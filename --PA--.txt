@@ -1,0 +1,29 @@
+--PA--
+--As per the defined deliverable
+
+Project Work
+•Ensure to Follow Hybrid/Account Mandated RTO Process without deviation
+•Defect free delivery into SIT/UAT/Prod
+•Adhere to Coding Standards and best Practices
+•Involve in peer-to-peer review
+
+
+Delivery Excellence 
+•Ensure to contribute for the innovations to help achieve the CII Targets 
+•Create generic reusable tool that can be used in the project
+•Adapting at least 1 best practice borrowed from outside or innovations internally identified
+
+
+Operations
+•Regular and accurate timesheet entry(Cognizant and Customer)
+•Participate in organization activities like Fulfillment, help tracking operational activities at Project/Account level etc.
+
+
+Staffing Council & People Council
+•Participation in organization level activities like ERT,  Go green, Outreach and other Cognizant level activities
+
+
+Technology
+•2 Certification in a year on ETL/DB/Cloud/Domain/AIA technology
+•Active participation and completion of trainings as per the MCA/CCA roles assigned
+•Participate & Contribute to Hackathons
